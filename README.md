@@ -4,6 +4,24 @@ An open-source, local AI-assisted data quality and reconciliation agent powered 
 
 **AI decides. Python verifies. DataSentry enforces coverage.**
 
+## Sample Dataset
+
+The repository includes a synthetic sales dataset
+containing 50 transaction records.
+
+It contains intentionally introduced data quality issues
+to demonstrate:
+
+- Duplicate transaction detection
+- Missing values
+- Invalid numeric values
+- Date inconsistencies
+- Business-rule violations
+- Financial reconciliation differences
+
+Use this dataset to test the agent and explore its
+generated audit reports.
+
 ## Features
 
 - Duplicate transaction detection
@@ -77,7 +95,7 @@ Run automated tests:
 
 ## Testing
 
-Seven automated tests passed, covering:
+Four automated tests passed, covering:
 
 - Validation tool dispatch and mandatory coverage
 - Rejection of incorrect AI commentary
